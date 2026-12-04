@@ -1,0 +1,2 @@
+# Smart-claytherm-dual-chamber-sanitary-napkin-disposal-system-and-biobased-smoke-purification
+The Smart Dual-Chamber Sanitary Napkin Disposal System uses ClayTherm for thermal energy storage and biochar, zeolite and activated carbon for smoke purification. ESP8266 NodeMCU enables temperature monitoring and wireless communication, providing a hygienic, energy-efficient and eco-friendly waste disposal solution.
